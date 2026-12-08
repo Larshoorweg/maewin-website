@@ -1,0 +1,81 @@
+{
+ "cleanUrls": true,
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/faqs",
+   "destination": "/faq/",
+   "permanent": true
+  },
+  {
+   "source": "/cookie-policy",
+   "destination": "/privacy-policy/#cookies",
+   "permanent": true
+  },
+  {
+   "source": "/terms",
+   "destination": "/terms-and-conditions/",
+   "permanent": true
+  },
+  {
+   "source": "/privacy",
+   "destination": "/privacy-policy/",
+   "permanent": true
+  },
+  {
+   "source": "/treks",
+   "destination": "/tours/",
+   "permanent": true
+  },
+  {
+   "source": "/about-us",
+   "destination": "/about/",
+   "permanent": true
+  },
+  {
+   "source": "/contact-us",
+   "destination": "/contact/",
+   "permanent": true
+  },
+  {
+   "source": "/book",
+   "destination": "https://maewin-and-family-trekking.jaithaitravel.com/tours",
+   "permanent": false
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "has": [
+    {
+     "type": "host",
+     "value": ".*\\.vercel\\.app"
+    }
+   ],
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  },
+  {
+   "source": "/(images|media|dist|vendor)/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000"
+    }
+   ]
+  },
+  {
+   "source": "/google-rating.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=0, must-revalidate"
+    }
+   ]
+  }
+ ]
+}
