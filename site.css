@@ -559,7 +559,7 @@ x-dc{display:none!important}
   .mx-dp-count{ font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#7A5230; }
   .mx-dp-see{ display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
   .mx-dp-see-i{ display:flex; flex-direction:column; gap:9px; padding:24px 24px 26px; background:#fff; border:1px solid #E6DFD0; border-radius:24px; }
-  .mx-dp-num{ font-size:.75rem; font-weight:700; letter-spacing:.16em; color:#E08A1E; }
+  .mx-dp-num{ font-size:.75rem; font-weight:700; letter-spacing:.16em; color:#B5650C; }
   .mx-dp-see-i h3{ font-family:'Bitter',Georgia,serif; font-weight:800; font-size:1.3rem; line-height:1.15; letter-spacing:-.015em; color:#2F5D3A; }
   .mx-dp-see-i p{ color:#3F4A42; font-size:1rem; line-height:1.6; }
   .mx-dp-best{ display:flex; flex-direction:column; gap:16px; align-items:flex-start; padding:clamp(24px,4vw,36px); background:#fff; border:1px solid #E6DFD0; border-radius:26px; }
