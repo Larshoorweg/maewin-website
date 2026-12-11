@@ -3075,6 +3075,14 @@ class Component extends DCLogic {
     // url, price, jtTitle, jtMeta, jtDesc and jtImgUrl are copied from the live booking site (maewin-and-family-trekking.jaithaitravel.com), 8 Dec 2026.
     // Update them here when a tour changes there.
     return [
+      { id:'m4', act:'Trekking', band:'Mid-range', short:'Sleep at a jungle camp', code:'M4', days:2, duration:'2 days, 1 night', difficulty:'Moderate', price:2950, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-2-day-local-karen-family-trek-with-waterfalls-camping', jtTitle:'Chiang Mai: 2 Day Local Karen Family Trek with Waterfalls & Camping', jtMeta:'2 days', jtDesc:'Two-day jungle trek past five waterfalls, with home-cooked meals and an overnight stay in the mountains or a village.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/317904a1-086d-4ce2-9af7-aca02de42e0f/chiang-mai-2-day-local-karen-family-trek-with-waterfalls-camping-gallery-0-ef5a9798ab9110a5.webp',
+        title:'2-Day Jungle Camp Trek',
+        blurb:'Hike through hill tribe farmland to a waterfall and a jungle camp, and cook dinner with your guide.',
+        tags:['Jungle camp','Waterfall','Cook with your guide'] },
+      { id:'m5', act:'Trekking', band:'Premium', short:'Walk three days between villages', code:'M5', days:3, duration:'3 days, 2 nights', difficulty:'Challenging', price:3775, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-3-day-karen-village-trek-with-waterfalls-local-camping', jtTitle:'Chiang Mai: 3 Day Karen Village Trek with Waterfalls & Local Camping', jtMeta:'3 days', jtDesc:'Three-day trek across family land in Doi Inthanon, with camping under the stars and time in Karen villages.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/f73809f6-e761-4ab5-9214-95d161f9c620/chiang-mai-3-day-karen-village-trek-with-waterfalls-local-camping-gallery-0-55eb0d9f860d6b50.webp',
+        title:'3-Day Doi Inthanon Trek',
+        blurb:'Walk for three days between Karen villages in the Doi Inthanon area, sleeping in the hills for two nights.',
+        tags:['3 days','Karen villages','2 nights'] },
       { id:'m2', act:'Trekking', band:'Budget', short:'Hike to four Maewin waterfalls', code:'M2', days:1, duration:'1 day', difficulty:'Easy', price:1775, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-full-day-trekking-adventure-to-karen-villages-waterfalls', jtTitle:'Chiang Mai: Full Day Trekking Adventure to Karen Villages & Waterfalls', jtMeta:'1 day', jtDesc:'Day trek through farmland and two Karen villages, with four waterfalls and a waterfall lunch stop.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/c8e26b2b-b287-4560-b9b3-83521837163a/chiang-mai-fullday-trekking-adventure-to-karen-villages-waterfalls-gallery-0-ed44eb237b508d17.webp',
         title:'1-Day Maewin Waterfall Trek',
         blurb:'Hike between two Karen villages in the Maewin hills and swim at four waterfalls along the way.',
@@ -3091,18 +3099,10 @@ class Component extends DCLogic {
         title:'1-Day Doi Inthanon Summit Trek',
         blurb:'Trek between two Karen villages, then visit Wachirathan Waterfall and the Doi Inthanon summit.',
         tags:['Two Karen villages','Wachirathan Waterfall','Summit'] },
-      { id:'m4', act:'Trekking', band:'Mid-range', short:'Sleep at a jungle camp', code:'M4', days:2, duration:'2 days, 1 night', difficulty:'Moderate', price:2950, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-2-day-local-karen-family-trek-with-waterfalls-camping', jtTitle:'Chiang Mai: 2 Day Local Karen Family Trek with Waterfalls & Camping', jtMeta:'2 days', jtDesc:'Two-day jungle trek past five waterfalls, with home-cooked meals and an overnight stay in the mountains or a village.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/317904a1-086d-4ce2-9af7-aca02de42e0f/chiang-mai-2-day-local-karen-family-trek-with-waterfalls-camping-gallery-0-ef5a9798ab9110a5.webp',
-        title:'2-Day Jungle Camp Trek',
-        blurb:'Hike through hill tribe farmland to a waterfall and a jungle camp, and cook dinner with your guide.',
-        tags:['Jungle camp','Waterfall','Cook with your guide'] },
       { id:'m3', act:'Trekking', band:'Premium', short:'Reach the Doi Inthanon summit', code:'M3', days:2, duration:'2 days, 1 night', difficulty:'Challenging', price:5300, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-2-day-karen-village-trekking-doi-inthanon-exploration', jtTitle:'Chiang Mai: 2 Day Karen Village Trekking & Doi Inthanon Exploration', jtMeta:'2 days', jtDesc:'Doi Inthanon trek with Vachirathan Waterfall, royal pagodas, and an overnight in a Karen village.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/44ec4f33-3fb2-4f6a-b6ba-c012a6857de3/chiang-mai-doi-inthanon-summit-2-day-karen-village-trek-gallery-0-26d04c556c6bc996.webp',
         title:'2-Day Doi Inthanon Summit Trek',
         blurb:'Stand on Thailand\u2019s highest point at Doi Inthanon, then trek to a Karen village and stay overnight.',
         tags:['Summit','Karen village','Overnight'] },
-      { id:'m5', act:'Trekking', band:'Premium', short:'Walk three days between villages', code:'M5', days:3, duration:'3 days, 2 nights', difficulty:'Challenging', price:3775, special:false, url:'https://maewin-and-family-trekking.jaithaitravel.com/tour/chiang-mai-3-day-karen-village-trek-with-waterfalls-local-camping', jtTitle:'Chiang Mai: 3 Day Karen Village Trek with Waterfalls & Local Camping', jtMeta:'3 days', jtDesc:'Three-day trek across family land in Doi Inthanon, with camping under the stars and time in Karen villages.', jtImgUrl:'https://jaithai-prod.b-cdn.net/jaithai/tours_operators/f0384571-e285-4ad5-8329-8661aac93e7e/tours/f73809f6-e761-4ab5-9214-95d161f9c620/chiang-mai-3-day-karen-village-trek-with-waterfalls-local-camping-gallery-0-55eb0d9f860d6b50.webp',
-        title:'3-Day Doi Inthanon Trek',
-        blurb:'Walk for three days between Karen villages in the Doi Inthanon area, sleeping in the hills for two nights.',
-        tags:['3 days','Karen villages','2 nights'] },
     ];
   }
 
@@ -3551,7 +3551,7 @@ class Component extends DCLogic {
           ['Visit the office','Prefer to talk it through in person? Our office on Sripingmuang Road is open every day from 09:00 to 21:00.'] ],
         visitEyebrow:'All seven start here', visitA:'Trek from Chiang Mai with',
         visit:'Every one of our treks starts in Chiang Mai. Five walk the hills around Doi Inthanon and two spend the day in the Mae Wang valley.',
-        tours:[ ['m2'],['m6'],['d1'],['m1'],['m4'],['m3'],['m5'] ],
+        tours:[ ['m4'],['m5'],['m2'],['m6'],['d1'],['m1'],['m3'] ],
         best:[],
         know:[
           'Tell us where you are staying in Chiang Mai when you book, so we know where to collect you.',
