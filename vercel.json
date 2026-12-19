@@ -8,11 +8,6 @@
    "permanent": true
   },
   {
-   "source": "/cookie-policy",
-   "destination": "/privacy-policy/#cookies",
-   "permanent": true
-  },
-  {
    "source": "/terms",
    "destination": "/terms-and-conditions/",
    "permanent": true

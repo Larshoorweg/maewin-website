@@ -674,6 +674,19 @@
   .mx-legal ul{ margin:0 0 1.1em; padding-left:1.25em; }
   .mx-legal li{ margin:0 0 .35em; }
   .mx-legal strong{ color:#26302A; font-weight:600; }
+  .mx-legal h3{ font-family:'Bitter',Georgia,serif; font-weight:700; font-size:1.125rem; color:#26302A; margin:1.3em 0 .2em; }
+  .mx-ctab{ margin:0 0 1.3em; border:1px solid #DDD6C6; border-radius:14px; overflow:hidden; font-size:.9375rem; line-height:1.5; }
+  .mx-crow{ display:grid; grid-template-columns:1fr; gap:4px; padding:14px 16px; border-top:1px solid #DDD6C6; }
+  .mx-crow:first-child, .mx-chd + .mx-crow{ border-top:none; }
+  .mx-chd{ display:none; }
+  .mx-crow span[data-l]::before{ content:attr(data-l) ": "; font-weight:600; color:#26302A; }
+  .mx-crow code{ font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.875rem; background:#F7F3EA; padding:2px 6px; border-radius:6px; overflow-wrap:anywhere; }
+  @media (min-width:760px){
+    .mx-crow{ grid-template-columns:1.1fr 1.2fr 2fr .8fr 1fr; gap:14px; }
+    .mx-chd{ display:grid; background:#F7F3EA; font-weight:600; color:#26302A; }
+    .mx-chd + .mx-crow{ border-top:1px solid #DDD6C6; }
+    .mx-crow span[data-l]::before{ content:none; }
+  }
   .mx-legal a{ color:#2F5D3A; font-weight:600; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
   .mx-fq-sec{ padding:0 0 clamp(44px,6vw,72px); }
   .mx-fq-sec + .mx-fq-sec{ padding-top:clamp(44px,6vw,72px); border-top:1px solid #EEE8DB; }
@@ -2389,7 +2402,7 @@
         <nav class="mx-crumb mx-crumb-d" aria-label="Breadcrumb" data-rv="1"><button type="button" onClick="{{ navHome }}">Home</button><span aria-hidden="true">›</span><span>Privacy Policy</span></nav>
         <span class="mx-eyebrow" data-rv="1" style="transition-delay:.04s">Legal</span>
         <h1 class="mx-disp mx-h1p" data-rv="1" style="transition-delay:.08s; font-size:clamp(2.2rem,5.4vw,4.1rem); line-height:1.03;">Privacy <em>Policy</em></h1>
-        <p class="mx-lead" data-rv="1" style="transition-delay:.14s">Version 1.0. Effective date: 8 December 2026</p>
+        <p class="mx-lead" data-rv="1" style="transition-delay:.14s">Version 1.1. Effective date: 19 December 2026</p>
       </div>
     </div>
     <svg class="mx-ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
@@ -2463,6 +2476,7 @@
           <li>our guides, drivers and village hosts who run your trek or tour</li>
           <li>Jai Thai and its service providers for booking, payment, hosting and email (currently Stripe, Vercel and SendGrid)</li>
           <li>the providers that host this website and deliver messages from our enquiry form (currently Vercel and Twilio SendGrid)</li>
+          <li>Google, which provides the analytics we use with your consent (Google Analytics 4 and Google Tag Manager)</li>
           <li>the authorities, where the law requires it</li>
           </ul>
           <p>We do not sell, rent or trade your personal data.</p>
@@ -2491,7 +2505,7 @@
           </ul>
           <p>To use these rights for data held by us, contact us using the details below. For your booking account and payment data, contact Jai Thai at <a href="mailto:support@jaithaitravel.com">support@jaithaitravel.com</a>. If you live in the European Union, the GDPR gives you the same rights towards Jai Thai, and you may complain to your local data protection authority.</p>
           <h2 id="cookies">Cookies and tracking</h2>
-          <p>This website uses only the cookies and similar storage needed for it to work. It does not use analytics or advertising cookies.</p>
+          <p>This website uses the cookies needed for it to work and, only with your consent, analytics cookies from Google Analytics 4 (loaded through Google Tag Manager) to measure how the site is used. It does not use advertising cookies. Our <a href="/cookie-policy/" onClick="{{ navCookies }}">Cookie Policy</a> lists the cookies and explains how to change your choice.</p>
           <p>Fonts on this website are loaded from Google, and the photos on our tour cards from the Jai Thai image server. Both receive your IP address when your browser requests them.</p>
           <p>The booking pages are run by Jai Thai, and its cookie policy applies there: <a href="https://maewin-and-family-trekking.jaithaitravel.com/cookie-policy" target="_blank" rel="noopener">maewin-and-family-trekking.jaithaitravel.com/cookie-policy</a>.</p>
           <h2>Children's privacy</h2>
@@ -2593,6 +2607,56 @@
           <p>We may update these terms from time to time. The version in force when you make your booking applies to that booking.</p>
           <h2>12. Contact</h2>
           <p>Maewin and Family Trekking (company registration number 0503562000800), 29/7 Soi 3 Sripingmuang Rd, T.Changklan, Mueang Chiang Mai District, 50100, Thailand. Email: <a href="mailto:contact@maewintrekking.com">contact@maewintrekking.com</a>. WhatsApp for enquiries: +31 6 16202209. Phone and WhatsApp for questions about a booked trek: +66 87 664 9465. Tourism licence (TAT): 24/01062.</p>
+      </article>
+    </div>
+  </div>
+</div>
+</sc-if>
+<sc-if value="{{ isCookiePol }}">
+<div class="mx">
+  <section class="mx-phead">
+    <div class="mx-phead-sun" aria-hidden="true"></div>
+    <div class="mx-wrap">
+      <div class="mx-head" style="max-width:900px;">
+        <nav class="mx-crumb mx-crumb-d" aria-label="Breadcrumb" data-rv="1"><button type="button" onClick="{{ navHome }}">Home</button><span aria-hidden="true">›</span><span>Cookie Policy</span></nav>
+        <span class="mx-eyebrow" data-rv="1" style="transition-delay:.04s">Legal</span>
+        <h1 class="mx-disp mx-h1p" data-rv="1" style="transition-delay:.08s; font-size:clamp(2.2rem,5.4vw,4.1rem); line-height:1.03;">Cookie <em>Policy</em></h1>
+        <p class="mx-lead" data-rv="1" style="transition-delay:.14s">Version 1.0. Effective date: 19 December 2026</p>
+      </div>
+    </div>
+    <svg class="mx-ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 V80 L70 54 L130 72 L210 30 L290 68 L360 46 L450 76 L540 38 L620 66 L700 26 L790 62 L880 40 L960 72 L1050 34 L1130 64 L1210 42 L1300 70 L1380 46 L1440 62 V120 Z" fill="#2F5D3A"></path>
+      <path d="M0 120 V98 L60 82 L140 100 L230 66 L310 94 L400 74 L480 102 L570 72 L660 96 L750 62 L840 92 L930 76 L1010 100 L1100 70 L1190 94 L1280 78 L1360 98 L1440 84 V120 Z" fill="#FFFFFF"></path>
+    </svg>
+  </section>
+  <div class="mx-white" style="padding:0 0 clamp(56px,7vw,96px);">
+    <div class="mx-wrap">
+      <article class="mx-legal">
+          <p>This policy supplements our <a href="/privacy-policy/" onClick="{{ navPrivacy }}">Privacy Policy</a>.</p>
+          <h2>1. What Cookies Are</h2>
+          <p>Cookies are small text files stored on your device when you visit a website. Similar technologies (local storage, pixels, SDKs) work the same way. We use them to keep the site working, remember your choices, and (only with your consent) to measure how the site is used.</p>
+          <h2>2. Categories We Use</h2>
+          <h3>Strictly necessary</h3>
+          <p><strong>Always active, no consent required</strong><br>Remember your cookie choices, secure forms, and route traffic. The site cannot function without these.</p>
+          <h3>Analytics</h3>
+          <p><strong>Off by default, loads only with your consent</strong><br>Let us measure visits and understand how pages are used, so we can improve the website. Set by Google Analytics 4 with IP anonymisation and Google Consent Mode.</p>
+          <h2>3. Cookies Set On Our Site</h2>
+          <p>The table below lists the cookies we and our providers may set. Analytics cookies appear only after you allow them.</p>
+          <div class="mx-ctab" role="table">
+            <div class="mx-crow mx-chd" role="row"><span role="columnheader">Cookie</span><span role="columnheader">Provider</span><span role="columnheader">Purpose</span><span role="columnheader">Duration</span><span role="columnheader">Category</span></div>
+            <div class="mx-crow" role="row"><span role="cell" data-l="Cookie"><code>mw_cc</code></span><span role="cell" data-l="Provider">Maewin and Family Trekking (us)</span><span role="cell" data-l="Purpose">Stores your cookie consent choices.</span><span role="cell" data-l="Duration">180 days</span><span role="cell" data-l="Category">Strictly necessary</span></div>
+            <div class="mx-crow" role="row"><span role="cell" data-l="Cookie"><code>_ga</code></span><span role="cell" data-l="Provider">Google Analytics</span><span role="cell" data-l="Purpose">Distinguishes unique visitors.</span><span role="cell" data-l="Duration">13 months</span><span role="cell" data-l="Category">Analytics</span></div>
+            <div class="mx-crow" role="row"><span role="cell" data-l="Cookie"><code>_ga_&lt;container-id&gt;</code></span><span role="cell" data-l="Provider">Google Analytics</span><span role="cell" data-l="Purpose">Persists the analytics session state.</span><span role="cell" data-l="Duration">13 months</span><span role="cell" data-l="Category">Analytics</span></div>
+          </div>
+          <p>The map on our contact page is loaded from Google Maps. Google may set its own cookies inside the map when you view or use it.</p>
+          <p>Bookings and accounts run on our booking pages, which are operated by Jai Thai Travel. The Jai Thai cookie policy applies there: <a href="https://maewin-and-family-trekking.jaithaitravel.com/cookie-policy" target="_blank" rel="noopener">maewin-and-family-trekking.jaithaitravel.com/cookie-policy</a>.</p>
+          <h2>4. Managing Your Choices</h2>
+          <p>You can change or withdraw your consent at any time using the "Cookie preferences" link in the footer of any page. We load Google Tag Manager with analytics cookies declined; withdrawing analytics consent declines them again and removes the analytics cookies from your device. You can also block or delete cookies in your browser settings, though strictly necessary cookies cannot be switched off without breaking core features.</p>
+          <p><button type="button" class="mx-btn mx-btn-o" onClick="{{ openCookiePrefs }}">Open cookie preferences</button></p>
+          <h2>5. Changes</h2>
+          <p>When this policy changes materially we update the version above and, where the cookie disclosure itself changes, ask you to review your choices again.</p>
+          <h2>Questions about cookies?</h2>
+          <p>Email <a href="mailto:contact@maewintrekking.com">contact@maewintrekking.com</a> and we respond within one month.</p>
       </article>
     </div>
   </div>
@@ -2889,7 +2953,7 @@
             <a href="https://wa.me/66876649465" target="_blank" rel="noopener">WhatsApp, operational questions: +66 87 664 9465</a>
             <a href="https://maps.app.goo.gl/cpDgN9NuH4SMUK5d8" target="_blank" rel="noopener" class="jt-foot-muted jt-foot-addr">29/7 Soi 3 Sripingmuang Rd, T.Changklan, Mueang Chiang Mai District, 50100, Thailand</a>
             <span class="jt-foot-muted">Open daily, 09:00 to 21:00</span>
-            <span class="jt-foot-social"><a href="https://www.facebook.com/MaewinAndFamilyTrekking/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tripadvisor.com/Attraction_Review-g293917-d13743016-Reviews-Chiang_Mai_Trekking_with_Maewin_And_Family-Chiang_Mai.html" target="_blank" rel="noopener">Tripadvisor</a><a href="https://www.youtube.com/watch?v=pFWhqj9yzDU" target="_blank" rel="noopener">YouTube</a></span>
+            <span class="jt-foot-social"><a href="https://www.facebook.com/MaewinAndFamilyTrekking/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tripadvisor.com/Attraction_Review-g293917-d13743016-Reviews-Chiang_Mai_Trekking_with_Maewin_And_Family-Chiang_Mai.html" target="_blank" rel="noopener">Tripadvisor</a><a href="https://www.youtube.com/watch?v=pFWhqj9yzDU" target="_blank" rel="noopener">YouTube</a><a href="https://share.google/u6JbPEHubZml948EG" target="_blank" rel="noopener" aria-label="Maewin and Family Trekking on Google">Google</a></span>
           </div>
         </div>
       </div>
@@ -2899,8 +2963,8 @@
       <span class="jt-foot-legal">
         <a href="/privacy-policy/" onClick="{{ navPrivacy }}">Privacy Policy</a>
         <a href="/terms-and-conditions/" onClick="{{ navTerms }}">Terms &amp; Conditions</a>
-        <a href="/privacy-policy/#cookies" onClick="{{ navCookies }}">Cookie Policy</a>
-        <button type="button" onClick="{{ navCookies }}">Cookie preferences</button>
+        <a href="/cookie-policy/" onClick="{{ navCookies }}">Cookie Policy</a>
+        <button type="button" onClick="{{ openCookiePrefs }}">Cookie preferences</button>
       </span>
       <a class="jt-foot-pill" href="https://jaithaitravel.com" target="_blank" rel="noopener"><svg viewBox="0 0 97 113.94" aria-hidden="true"><path fill="currentColor" d="M91.36,0H36.47V12.54H85.09V72.26a28.36,28.36,0,0,1-.59,5.79c-.08.41-.16.83-.28,1.24a28.63,28.63,0,0,1-4,9,.67.67,0,0,0-.09.14c-.21.31-.42.63-.66.94s-.48.65-.75,1-.47.59-.72.88l-.14.16c-.23.28-.48.55-.74.81a10.22,10.22,0,0,1-.86.88c-.29.3-.59.58-.89.84s-.6.54-.92.79l0,0c-.3.25-.61.49-.93.73s-.65.49-1,.72c-.66.46-1.34.9-2,1.3a31.6,31.6,0,0,1-3.35,1.66l-1,.37c-.24.09-.48.18-.73.25a7.62,7.62,0,0,1-.88.3l-.49.14c-.29.09-.57.18-.86.24a2,2,0,0,1-.23.06c-.39.1-.79.19-1.18.27s-.8.16-1.2.22-1,.15-1.49.2a27.63,27.63,0,0,1-3.16.18H53.66a42.48,42.48,0,0,1-10.31-1.23l-1.18-.31-.74-.21h0l-1.24-.39-1.32-.45a49.46,49.46,0,0,1-9.4-4.62c-.79-.49-1.56-1-2.34-1.59a53.49,53.49,0,0,1-8.44-7.53l-.48-.51c-3-3.56-4.7-6.74-5.4-10a12.23,12.23,0,0,1,1.82-9.29,10.52,10.52,0,0,1,6.69-4.74c2.75-.54,6.37-.52,10.12,4.33q.21.27.39.54l.3.43a6.27,6.27,0,0,0,9.76.56c.45-.5.89-1,1.32-1.52a20.85,20.85,0,0,1,1.88-2,9.55,9.55,0,0,1,8.49-2.32,10.62,10.62,0,0,1,7.35,6.27A12.45,12.45,0,0,1,60.66,78c-1,2.17-7.14,10.23-11.49,15.57a33.31,33.31,0,0,0,4.49.29H55c.39,0,.73,0,1,0a21.29,21.29,0,0,0,11.36-3.26A55.74,55.74,0,0,0,72,83.42a25.21,25.21,0,0,0,.38-21.78A23.11,23.11,0,0,0,56.24,48.29,22.08,22.08,0,0,0,37.35,53a21.08,21.08,0,0,0-18.47-4.72A23,23,0,0,0,4.13,58.4,24.92,24.92,0,0,0,.54,77.23c1.17,5.36,3.75,10.29,8.17,15.51l.16.2.57.61a65.16,65.16,0,0,0,13.35,11.26c13.42,8.43,25,9.13,30.72,9.13l1.72,0H56A41.72,41.72,0,0,0,97.63,72.26V0Z"></path></svg>Powered by Jai Thai</a>
     </div>
@@ -3609,6 +3673,7 @@ class Component extends DCLogic {
       home: ['Chiang Mai Trekking Tours' + B, 'Guided treks from Chiang Mai to Karen villages and waterfalls in the Doi Inthanon area. Run since 2013 with guides from the Maewin hills.'],
       about: ['About Maewin and Family Trekking | Chiang Mai', 'Maewin and Family Trekking runs guided treks from Chiang Mai. Founded in 2013 by Tai and Patboon to support the village of Baan Pratu Mueang.'],
       privacy: ['Privacy Policy' + B, 'How Maewin and Family Trekking collects, uses and protects your personal data when you visit this website, send an enquiry or book a trek.'],
+      cookies: ['Cookie Policy' + B, 'How Maewin and Family Trekking uses cookies and similar technologies on this website, and how to manage or withdraw your consent.'],
       terms: ['Terms & Conditions' + B, 'The terms for booking a trek with Maewin and Family Trekking: who you book with, payment, cancellations, your responsibilities and liability.'],
       treks: ['Chiang Mai Tours' + B, 'Seven guided treks from Chiang Mai: day hikes, bamboo rafting, elephant care, the Doi Inthanon summit and overnight treks in the hills.'],
       dests: ['Chiang Mai Trek Destinations' + B, 'The places our treks visit southwest of Chiang Mai: Doi Inthanon, Thailand’s highest mountain, and the Mae Wang river valley.'],
@@ -3663,6 +3728,7 @@ class Component extends DCLogic {
         'https://www.facebook.com/MaewinAndFamilyTrekking/',
         'https://www.tripadvisor.com/Attraction_Review-g293917-d13743016-Reviews-Chiang_Mai_Trekking_with_Maewin_And_Family-Chiang_Mai.html',
         'https://www.youtube.com/watch?v=pFWhqj9yzDU',
+        'https://share.google/u6JbPEHubZml948EG',
         'https://maewin-and-family-trekking.jaithaitravel.com/' ],
     };
   }
@@ -3685,7 +3751,7 @@ class Component extends DCLogic {
         graph.push({ '@type': key === 'about' ? 'AboutPage' : (key === 'contact' ? 'ContactPage' : (key === 'treks' || key === 'dests' || key === 'blog' ? 'CollectionPage' : 'WebPage')), '@id': url + '#webpage', url: url, name: meta, inLanguage: 'en', isPartOf: { '@id': O + '/#website' }, about: { '@id': O + '/#business' } });
         // breadcrumbs on every page below home
         if (key !== 'home') {
-          var names = { about:'About us', treks:'Tours', dests:'Destinations', faq:'FAQ', blog:'Blog', contact:'Contact us', privacy:'Privacy Policy', terms:'Terms & Conditions', 'dest:doi-inthanon':'Doi Inthanon', 'dest:mae-wang':'Mae Wang', 'dest:chiang-mai':'Chiang Mai' };
+          var names = { about:'About us', treks:'Tours', dests:'Destinations', faq:'FAQ', blog:'Blog', contact:'Contact us', privacy:'Privacy Policy', terms:'Terms & Conditions', cookies:'Cookie Policy', 'dest:doi-inthanon':'Doi Inthanon', 'dest:mae-wang':'Mae Wang', 'dest:chiang-mai':'Chiang Mai' };
           var items = [{ '@type': 'ListItem', position: 1, name: 'Home', item: O + '/' }];
           if (key.indexOf('dest:') === 0) items.push({ '@type': 'ListItem', position: 2, name: 'Destinations', item: O + '/destinations/' });
           items.push({ '@type': 'ListItem', position: items.length + 1, name: names[key], item: url });
@@ -3710,7 +3776,7 @@ class Component extends DCLogic {
 
   // Clean, lowercase, hyphenated URL of every page (the site architecture). Used for the canonical tag and og:url.
   pageRoutes() {
-    return { home:'/', about:'/about/', treks:'/tours/', dests:'/destinations/', 'dest:doi-inthanon':'/destinations/doi-inthanon/', 'dest:mae-wang':'/destinations/mae-wang/', 'dest:chiang-mai':'/destinations/chiang-mai/', faq:'/faq/', blog:'/blog/', contact:'/contact/', privacy:'/privacy-policy/', terms:'/terms-and-conditions/' };
+    return { home:'/', about:'/about/', treks:'/tours/', dests:'/destinations/', 'dest:doi-inthanon':'/destinations/doi-inthanon/', 'dest:mae-wang':'/destinations/mae-wang/', 'dest:chiang-mai':'/destinations/chiang-mai/', faq:'/faq/', blog:'/blog/', contact:'/contact/', privacy:'/privacy-policy/', terms:'/terms-and-conditions/', cookies:'/cookie-policy/' };
   }
   // Share image per page (Open Graph and Twitter).
   pageShareImages() {
@@ -4058,7 +4124,9 @@ class Component extends DCLogic {
       isTerms: s.page==='terms',
       navPrivacy: function(e){ if (e && e.preventDefault) e.preventDefault(); self.go('privacy'); },
       navTerms: function(e){ if (e && e.preventDefault) e.preventDefault(); self.go('terms'); },
-      navCookies: function(e){ if (e && e.preventDefault) e.preventDefault(); self.go('privacy'); setTimeout(function(){ var el = document.getElementById('cookies'); if (el && el.scrollIntoView) el.scrollIntoView(); }, 120); },
+      isCookiePol: s.page==='cookies',
+      navCookies: function(e){ if (e && e.preventDefault) e.preventDefault(); self.go('cookies'); },
+      openCookiePrefs: function(e){ if (e && e.preventDefault) e.preventDefault(); if (window.mwCookiePrefs) window.mwCookiePrefs(); else self.go('cookies'); },
       navBlog: function(){ self.go('blog'); },
       faqGroups: faqGroups,
       blogPosts: blogPosts,
